@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">Símbolo EPOC GAMES</title>
+  <rect width="48" height="48" rx="14" fill="#d1f15b"/>
+  <path d="M13 34 30 12v22H13Z" fill="#10242e"/>
+  <path d="M17 31 29 16v15H17Z" fill="#ff7856"/>
+  <path d="M12 37c7-4 15-4 24-1" fill="none" stroke="#10242e" stroke-linecap="round" stroke-width="2.5"/>
+  <circle cx="34.5" cy="13.5" r="3.5" fill="#357d73"/>
+</svg>
