@@ -1,7 +1,7 @@
 /* Exclusão de conta do Regatas CBM pelo site.
    API: endereço do serviço no Cloud Run, sem barra no fim. Enquanto estiver
    vazio, a página mostra o aviso "soon" e não envia nada. */
-var API = "";
+var API = "https://vento-facil-api-c35awc6uaa-uc.a.run.app";
 
 (function () {
   var form = document.getElementById("delete-form");
